@@ -1,0 +1,26 @@
+{
+  "name": "moph-provider-id",
+  "version": "1.0.0",
+  "description": "Login with MOPH Health ID and Provider ID (Thai Ministry of Public Health) for TypeScript, JavaScript, Go and Java, with a mock server.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": { "moph-mock": "dist/mock.js" },
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" },
+    "./mock": { "types": "./dist/mock.d.ts", "default": "./dist/mock.js" }
+  },
+  "files": ["dist"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "check": "tsc -p tsconfig.check.json",
+    "test": "node --test test/*.test.ts",
+    "live": "node test/live.ts",
+    "mock": "node dist/mock.js"
+  },
+  "repository": "github:nuttakulsv/moph-provider-id",
+  "license": "MIT",
+  "devDependencies": { "@types/node": "^24.0.0", "typescript": "^5.9.0" }
+}
