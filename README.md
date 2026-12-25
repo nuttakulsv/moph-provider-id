@@ -71,7 +71,7 @@ if errors.Is(err, mophid.ErrNotProvider) { /* ล็อกอินได้ แ
 <dependency>
   <groupId>com.github.nuttakulsv</groupId>
   <artifactId>moph-provider-id</artifactId>
-  <version>v1.0.0</version>
+  <version>v1.0.1</version>
 </dependency>
 ```
 

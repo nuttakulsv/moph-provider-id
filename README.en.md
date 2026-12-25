@@ -28,7 +28,7 @@ node examples/node.ts     # in another terminal, then open http://localhost:3000
 
 - `npm install github:nuttakulsv/moph-provider-id` (Node 20+)
 - `go get github.com/nuttakulsv/moph-provider-id/go@latest`
-- JitPack: `com.github.nuttakulsv:moph-provider-id:v1.0.0` (Java 17+)
+- JitPack: `com.github.nuttakulsv:moph-provider-id:v1.0.1` (Java 17+)
 
 ## Your part
 
