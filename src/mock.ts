@@ -44,7 +44,7 @@ export async function startMock(port = 9600): Promise<{ url: string; server: Ser
   };
 
   async function answer(req: IncomingMessage, res: ServerResponse) {
-    const { pathname, searchParams: q } = new URL(req.url ?? '/', 'http://localhost');
+    const { pathname, searchParams: q } = new URL('/' + (req.url ?? '').replace(/^\/+/, ''), 'http://localhost');
     const json = (status: number, body: object) => res.writeHead(status, { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' }).end(JSON.stringify(body));
     const healthError = (status: number, message: string) => json(status, { status: 'fail', data: null, message, status_code: status });
     const providerError = (status: number, message: string, message_th: string) => json(status, { status, message, message_th });

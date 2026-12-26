@@ -42,7 +42,7 @@ function current(req: IncomingMessage) {
 }
 
 async function handle(req: IncomingMessage, res: ServerResponse) {
-  const url = new URL(req.url ?? '/', redirectUri);
+  const url = new URL('/' + (req.url ?? '').replace(/^\/+/, ''), redirectUri);
   const redirect = (location: string, ...cookies: string[]) => res.writeHead(303, { location, 'set-cookie': cookies, 'cache-control': 'no-store' }).end();
 
   switch (`${req.method} ${url.pathname}`) {
