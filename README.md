@@ -122,6 +122,7 @@ include: { permissions: true, positionType: true, mophTokens: true }
 ## ที่เกี่ยวข้อง
 
 [thaid](https://github.com/nuttakulsv/thaid) ล็อกอินประชาชนด้วย ThaID ·
+[tangrath-login](https://github.com/nuttakulsv/tangrath-login) ล็อกอินประชาชนด้วยทางรัฐ ·
 [thailand-post-api](https://github.com/nuttakulsv/thailand-post-api) เช็กพัสดุไปรษณีย์ไทย
 
 MIT
